@@ -17,5 +17,6 @@ _Figure 1. Grey matter and white matter group differences between individuals wi
 ## Image-based Disease Heterogeneity Models
 Our research team has developed ML tools to uncover imaging patterns of disease heterogeneity from MRI data. These tools help us identify distinct disease subtypes that shed light on the underlying neuroanatomical differences associated with various pathologies. Our previous work has identified four distinct disease subtypes for Alzheimer's disease and two subtypes for schizophrenia. The pre-trained models provided in NiChart will enable users to obtain more nuanced measures beyond the traditional disease scores.
 ![image](https://github.com/user-attachments/assets/d1b2853d-e600-4d30-9db3-d4368c2dab7d)
+
 _Figure 2. Alzheimer's disease subtypes identified by the SMILE-GAN method (from [2](https://www.nature.com/articles/s41467-021-26703-z))._
 
